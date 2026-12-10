@@ -102,6 +102,9 @@ MoonBit のコンパイル（`moonbit/` 以下）と TypeScript のビルドが�
 # TypeScript テスト（vitest）
 mise run test
 
+# TypeScript / TSX の C0・C1・C2・MCC（Node.js 24 以上）
+bun run test:c2mcc
+
 # MoonBit テスト
 mise run moon:test
 
@@ -112,6 +115,8 @@ mise run moon:coverage
 mise run test:mutation   # TS 中核ロジック（Stryker）
 mise run moon:mutation   # MoonBit GA ロジック（簡易スクリプト）
 ```
+
+`test:c2mcc` のレポートは `coverage-c2mcc/` に出力します。`.vue` と MoonBit は対象外です。従来の `test:coverage` は CI の既存レポート用に維持しています。
 
 ### Lint / Format
 

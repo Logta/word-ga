@@ -1,6 +1,7 @@
 node_modules/
 dist/
 coverage/
+coverage-c2mcc/
 _build/
 
 *.log
