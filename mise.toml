@@ -1,5 +1,5 @@
 [tools]
-bun = "1.4.4"
+bun = "1.4.5"
 
 [env]
 # MoonBitツールチェーン（mise未対応のため公式インストーラで管理）。
@@ -61,7 +61,7 @@ run = "bun run fmt"
 # mutation testing（重いので CI には入れず手動で回す。レポートは reports/ に出る）
 [tasks."test:mutation"]
 description = "TS 中核ロジックの mutation testing（Stryker。vitest-runner が Bun ランタイムで動かないため Node で実行）"
-tools = { node = "26.13.0" }
+tools = { node = "26.15.0" }
 run = "node node_modules/@stryker-mutator/core/bin/stryker.js run"
 
 [tasks."moon:mutation"]
